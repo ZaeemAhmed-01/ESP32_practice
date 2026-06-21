@@ -1,0 +1,237 @@
+Command: /home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/espIdf/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/zaeem/projects/project03_ledC/build/project03_ledC.elf /home/zaeem/projects/project03_ledC/build/bootloader/bootloader.elf -m '/home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python' '/home/espIdf/esp-idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyUSB0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d5302: [0;33mrgb_led_controller_http_server_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m149[0m
+[0m--- 0x400d519a: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m13[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4350[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x40087665: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40087662: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4350[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4350[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4350[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x40087665: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40087662: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4350[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40087667: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m4350[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x4008766d: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4008766a: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x40080400: [0;33m_invalid_pc_placeholder[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/xtensa_vectors.S[0m[0m:[1;31m2235[0m
+[0m--- 0x40080644: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/espIdf/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m--- 0x40087665: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x40000000: [0;33m_WindowOverflow4[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c46c: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x4000c477: [0;33mmemset[0m[0m in [0;32mROM[0m
+[0m--- 0x40087662: [0;33mledc_ll_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/esp32/include/hal/ledc_ll.h[0m[0m:[1;31m519[0m
+[0m--- (inlined by) [0;33mledc_hal_set_duty_start[0m[0m at [0;32m/home/espIdf/esp-idf/components/hal/ledc_hal_iram.c[0m[0m:[1;31m21[0m
+[0m--- 0x400d5d22: [0;33m_ledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1026[0m
+[0m--- 0x400d622b: [0;33mledc_update_duty[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_driver_ledc/src/ledc.c[0m[0m:[1;31m1036[0m
+[0m--- 0x400d5269: [0;33mrgb_led_controller_set_color[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m102[0m
+[0m--- 0x400d52de: [0;33mrgb_led_controller_wifi_app_started[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/rgb_led_controller.c[0m[0m:[1;31m141[0m
+[0m--- 0x400d5191: [0;33mapp_main[0m[0m at [0;32m/home/zaeem/projects/project03_ledC/main/project03_ledC.c[0m[0m:[1;31m11[0m
+[0m--- 0x400d34ca: [0;33mmain_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/app_startup.c[0m[0m:[1;31m199[0m
+[0m--- 0x400db61d: [0;33mvPortTaskWrapper[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/portable/xtensa/port.c[0m[0m:[1;31m143[0m
+[0m--- 0x4008494e: [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m64[0m
+[0m--- 0x400815c8: [0;33mipc_task[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/esp_ipc.c[0m[0m:[1;31m53[0m
+[0m--- 0x4008494b: [0;33mxt_utils_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/xtensa/include/xt_utils.h[0m[0m:[1;31m82[0m
+[0m--- (inlined by) [0;33mesp_cpu_wait_for_intr[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_hw_support/cpu.c[0m[0m:[1;31m55[0m
+[0m--- 0x400db07f: [0;33mesp_vApplicationIdleHook[0m[0m at [0;32m/home/espIdf/esp-idf/components/esp_system/freertos_hooks.c[0m[0m:[1;31m58[0m
+[0m--- 0x400dbefe: [0;33mprvIdleTask[0m[0m at [0;32m/home/espIdf/esp-idf/components/freertos/FreeRTOS-Kernel/tasks.c[0m[0m:[1;31m43

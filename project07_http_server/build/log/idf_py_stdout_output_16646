@@ -1,0 +1,60 @@
+Command: ninja all
+[0/1] Re-running CMake...
+-- Component directory /home/espIdf/esp-idf/components/mqtt does not contain a CMakeLists.txt file. No component will be added
+-- Minimal build - OFF
+-- git rev-parse returned 'fatal: not a git repository (or any of the parent directories): .git'
+-- Could not use 'git describe' to determine PROJECT_VER.
+-- Building ESP-IDF components for target esp32
+-- ESP-TEE is currently supported only on the esp32c6;esp32h2;esp32c5;esp32c61 SoCs
+-- KCONFIG_REPORT_VERBOSITY not set, using default
+-- Project sdkconfig file /home/zaeem/projects/project07_http_server/sdkconfig
+-- Compiler supported targets: xtensa-esp-elf
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- App "project07_HTTP_SERVER" version: 1
+-- USING O3
+-- Adding linker script /home/espIdf/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+--   -> Preprocessing .in script: /home/espIdf/esp-idf/components/esp_system/ld/esp32/memory.ld.in
+-- Adding linker script /home/espIdf/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Preprocessing .in script: /home/espIdf/esp-idf/components/esp_system/ld/esp32/sections.ld.in
+--   -> Applying ldgen processing: /home/zaeem/projects/project07_http_server/build/esp-idf/esp_system/ld/sections.ld.in
+-- Adding linker script /home/espIdf/esp-idf/components/esp_rom/esp32/ld/esp32.rom.ld
+-- Adding linker script /home/espIdf/esp-idf/components/esp_rom/esp32/ld/esp32.rom.api.ld
+-- Adding linker script /home/espIdf/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libgcc.ld
+-- Adding linker script /home/espIdf/esp-idf/components/esp_rom/esp32/ld/esp32.rom.libc-funcs.ld
+-- Adding linker script /home/espIdf/esp-idf/components/soc/esp32/ld/esp32.peripherals.ld
+-- Component idf::esp_trace will be linked with -Wl,--whole-archive
+-- Components: app_trace app_update bootloader bootloader_support bt cmock console cxx driver efuse esp-tls esp_adc esp_app_format esp_blockdev esp_bootloader_format esp_coex esp_common esp_driver_ana_cmpr esp_driver_bitscrambler esp_driver_cam esp_driver_dac esp_driver_gpio esp_driver_gptimer esp_driver_i2c esp_driver_i2s esp_driver_i3c esp_driver_isp esp_driver_jpeg esp_driver_ledc esp_driver_mcpwm esp_driver_parlio esp_driver_pcnt esp_driver_ppa esp_driver_rmt esp_driver_sd_intf esp_driver_sdio esp_driver_sdm esp_driver_sdmmc esp_driver_sdspi esp_driver_spi esp_driver_touch_sens esp_driver_tsens esp_driver_twai esp_driver_uart esp_driver_usb_serial_jtag esp_eth esp_event esp_gdbstub esp_hal_ana_cmpr esp_hal_ana_conv esp_hal_cam esp_hal_dma esp_hal_emac esp_hal_gpio esp_hal_i2c esp_hal_i2s esp_hal_jpeg esp_hal_lcd esp_hal_mcpwm esp_hal_mspi esp_hal_parlio esp_hal_pcnt esp_hal_rmt esp_hal_timg esp_hal_touch_sens esp_hal_twai esp_hal_usb esp_hal_wdt esp_hid esp_http_client esp_http_server esp_https_ota esp_https_server esp_hw_support esp_lcd esp_libc esp_local_ctrl esp_mm esp_netif esp_netif_stack esp_partition esp_phy esp_pm esp_psram esp_ringbuf esp_rom esp_security esp_stdio esp_system esp_timer esp_trace esp_usb_cdc_rom_console esp_wifi espcoredump esptool_py fatfs freertos hal heap http_parser idf_test ieee802154 log lwip main mbedtls nvs_flash nvs_sec_provider openthread partition_table perfmon protobuf-c protocomm pthread rt sdmmc soc spi_flash spiffs tcp_transport ulp unity vfs wear_levelling wpa_supplicant xtensa
+-- Component paths: /home/espIdf/esp-idf/components/app_trace /home/espIdf/esp-idf/components/app_update /home/espIdf/esp-idf/components/bootloader /home/espIdf/esp-idf/components/bootloader_support /home/espIdf/esp-idf/components/bt /home/espIdf/esp-idf/components/cmock /home/espIdf/esp-idf/components/console /home/espIdf/esp-idf/components/cxx /home/espIdf/esp-idf/components/driver /home/espIdf/esp-idf/components/efuse /home/espIdf/esp-idf/components/esp-tls /home/espIdf/esp-idf/components/esp_adc /home/espIdf/esp-idf/components/esp_app_format /home/espIdf/esp-idf/components/esp_blockdev /home/espIdf/esp-idf/components/esp_bootloader_format /home/espIdf/esp-idf/components/esp_coex /home/espIdf/esp-idf/components/esp_common /home/espIdf/esp-idf/components/esp_driver_ana_cmpr /home/espIdf/esp-idf/components/esp_driver_bitscrambler /home/espIdf/esp-idf/components/esp_driver_cam /home/espIdf/esp-idf/components/esp_driver_dac /home/espIdf/esp-idf/components/esp_driver_gpio /home/espIdf/esp-idf/components/esp_driver_gptimer /home/espIdf/esp-idf/components/esp_driver_i2c /home/espIdf/esp-idf/components/esp_driver_i2s /home/espIdf/esp-idf/components/esp_driver_i3c /home/espIdf/esp-idf/components/esp_driver_isp /home/espIdf/esp-idf/components/esp_driver_jpeg /home/espIdf/esp-idf/components/esp_driver_ledc /home/espIdf/esp-idf/components/esp_driver_mcpwm /home/espIdf/esp-idf/components/esp_driver_parlio /home/espIdf/esp-idf/components/esp_driver_pcnt /home/espIdf/esp-idf/components/esp_driver_ppa /home/espIdf/esp-idf/components/esp_driver_rmt /home/espIdf/esp-idf/components/esp_driver_sd_intf /home/espIdf/esp-idf/components/esp_driver_sdio /home/espIdf/esp-idf/components/esp_driver_sdm /home/espIdf/esp-idf/components/esp_driver_sdmmc /home/espIdf/esp-idf/components/esp_driver_sdspi /home/espIdf/esp-idf/components/esp_driver_spi /home/espIdf/esp-idf/components/esp_driver_touch_sens /home/espIdf/esp-idf/components/esp_driver_tsens /home/espIdf/esp-idf/components/esp_driver_twai /home/espIdf/esp-idf/components/esp_driver_uart /home/espIdf/esp-idf/components/esp_driver_usb_serial_jtag /home/espIdf/esp-idf/components/esp_eth /home/espIdf/esp-idf/components/esp_event /home/espIdf/esp-idf/components/esp_gdbstub /home/espIdf/esp-idf/components/esp_hal_ana_cmpr /home/espIdf/esp-idf/components/esp_hal_ana_conv /home/espIdf/esp-idf/components/esp_hal_cam /home/espIdf/esp-idf/components/esp_hal_dma /home/espIdf/esp-idf/components/esp_hal_emac /home/espIdf/esp-idf/components/esp_hal_gpio /home/espIdf/esp-idf/components/esp_hal_i2c /home/espIdf/esp-idf/components/esp_hal_i2s /home/espIdf/esp-idf/components/esp_hal_jpeg /home/espIdf/esp-idf/components/esp_hal_lcd /home/espIdf/esp-idf/components/esp_hal_mcpwm /home/espIdf/esp-idf/components/esp_hal_mspi /home/espIdf/esp-idf/components/esp_hal_parlio /home/espIdf/esp-idf/components/esp_hal_pcnt /home/espIdf/esp-idf/components/esp_hal_rmt /home/espIdf/esp-idf/components/esp_hal_timg /home/espIdf/esp-idf/components/esp_hal_touch_sens /home/espIdf/esp-idf/components/esp_hal_twai /home/espIdf/esp-idf/components/esp_hal_usb /home/espIdf/esp-idf/components/esp_hal_wdt /home/espIdf/esp-idf/components/esp_hid /home/espIdf/esp-idf/components/esp_http_client /home/espIdf/esp-idf/components/esp_http_server /home/espIdf/esp-idf/components/esp_https_ota /home/espIdf/esp-idf/components/esp_https_server /home/espIdf/esp-idf/components/esp_hw_support /home/espIdf/esp-idf/components/esp_lcd /home/espIdf/esp-idf/components/esp_libc /home/espIdf/esp-idf/components/esp_local_ctrl /home/espIdf/esp-idf/components/esp_mm /home/espIdf/esp-idf/components/esp_netif /home/espIdf/esp-idf/components/esp_netif_stack /home/espIdf/esp-idf/components/esp_partition /home/espIdf/esp-idf/components/esp_phy /home/espIdf/esp-idf/components/esp_pm /home/espIdf/esp-idf/components/esp_psram /home/espIdf/esp-idf/components/esp_ringbuf /home/espIdf/esp-idf/components/esp_rom /home/espIdf/esp-idf/components/esp_security /home/espIdf/esp-idf/components/esp_stdio /home/espIdf/esp-idf/components/esp_system /home/espIdf/esp-idf/components/esp_timer /home/espIdf/esp-idf/components/esp_trace /home/espIdf/esp-idf/components/esp_usb_cdc_rom_console /home/espIdf/esp-idf/components/esp_wifi /home/espIdf/esp-idf/components/espcoredump /home/espIdf/esp-idf/components/esptool_py /home/espIdf/esp-idf/components/fatfs /home/espIdf/esp-idf/components/freertos /home/espIdf/esp-idf/components/hal /home/espIdf/esp-idf/components/heap /home/espIdf/esp-idf/components/http_parser /home/espIdf/esp-idf/components/idf_test /home/espIdf/esp-idf/components/ieee802154 /home/espIdf/esp-idf/components/log /home/espIdf/esp-idf/components/lwip /home/zaeem/projects/project07_http_server/main /home/espIdf/esp-idf/components/mbedtls /home/espIdf/esp-idf/components/nvs_flash /home/espIdf/esp-idf/components/nvs_sec_provider /home/espIdf/esp-idf/components/openthread /home/espIdf/esp-idf/components/partition_table /home/espIdf/esp-idf/components/perfmon /home/espIdf/esp-idf/components/protobuf-c /home/espIdf/esp-idf/components/protocomm /home/espIdf/esp-idf/components/pthread /home/espIdf/esp-idf/components/rt /home/espIdf/esp-idf/components/sdmmc /home/espIdf/esp-idf/components/soc /home/espIdf/esp-idf/components/spi_flash /home/espIdf/esp-idf/components/spiffs /home/espIdf/esp-idf/components/tcp_transport /home/espIdf/esp-idf/components/ulp /home/espIdf/esp-idf/components/unity /home/espIdf/esp-idf/components/vfs /home/espIdf/esp-idf/components/wear_levelling /home/espIdf/esp-idf/components/wpa_supplicant /home/espIdf/esp-idf/components/xtensa
+-- Configuring done (18.5s)
+-- Generating done (1.4s)
+-- Build files have been written to: /home/zaeem/projects/project07_http_server/build
+[1/11] Performing build step for 'bootloader'
+[1/1] cd /home/zaeem/projects/project07_http_server/build/bootloader && /home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/espIdf/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x1000 /home/zaeem/projects/project07_http_server/build/bootloader/bootloader.bin
+Bootloader binary size 0x66b0 bytes. 0x950 bytes (8%) free.
+[2/11] No install step for 'bootloader'
+[3/11] Completed 'bootloader'
+[4/11] Generating ../../me.png.S
+[5/11] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/http_server.c.obj
+[6/11] Building ASM object esp-idf/main/CMakeFiles/__idf_main.dir/__/__/me.png.S.obj
+[7/11] Linking C static library esp-idf/main/libmain.a
+[8/11] Generating esp-idf/esp_system/ld/sections.ld
+[9/11] Linking CXX executable project07_HTTP_SERVER.elf
+[10/11] Generating binary image from built executable
+esptool v5.2.dev1
+Creating ESP32 image...
+Merged 2 ELF sections.
+Successfully created ESP32 image.
+Generated /home/zaeem/projects/project07_http_server/build/project07_HTTP_SERVER.bin
+[11/11] cd /home/zaeem/projects/project07_http_server/build && /home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/espIdf/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/zaeem/projects/project07_http_server/build/partition_table/partition-table.bin /home/zaeem/projects/project07_http_server/build/project07_HTTP_SERVER.bin
+FAILED: CMakeFiles/app_check_size /home/zaeem/projects/project07_http_server/build/CMakeFiles/app_check_size 
+cd /home/zaeem/projects/project07_http_server/build && /home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/espIdf/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/zaeem/projects/project07_http_server/build/partition_table/partition-table.bin /home/zaeem/projects/project07_http_server/build/project07_HTTP_SERVER.bin
+Error: app partition is too small for binary project07_HTTP_SERVER.bin size 0x31db70:
+  - Part 'factory' 0/0 @ 0x10000 size 0x100000 (overflow 0x21db70)
+ninja: build stopped: subcommand failed.

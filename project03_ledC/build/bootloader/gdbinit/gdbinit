@@ -1,0 +1,2 @@
+source /home/zaeem/projects/project03_ledC/build/bootloader/gdbinit/symbols
+source /home/zaeem/projects/project03_ledC/build/bootloader/gdbinit/connect

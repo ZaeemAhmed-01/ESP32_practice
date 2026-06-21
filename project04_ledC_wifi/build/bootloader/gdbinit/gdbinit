@@ -1,0 +1,2 @@
+source /home/zaeem/projects/project04_ledC_wifi/build/bootloader/gdbinit/symbols
+source /home/zaeem/projects/project04_ledC_wifi/build/bootloader/gdbinit/connect

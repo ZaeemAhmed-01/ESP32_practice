@@ -1,0 +1,93 @@
+Command: /home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python /home/espIdf/esp-idf/tools/idf_monitor.py -p /dev/ttyUSB0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/zaeem/projects/project06_lecture08_ledC_wifi/build/project06_LECTURE08_LEDC_WIFI.elf /home/zaeem/projects/project06_lecture08_ledC_wifi/build/bootloader/bootloader.elf -m '/home/zaeem/.espressif/python_env/idf6.1_py3.12_env/bin/python' '/home/espIdf/esp-idf/tools/idf.py'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-1169-g0b8e7b0efa-dirty 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 19 2026 12:54:26[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (33) boot: chip revision: v3.0[0m
+[0;32mI (36) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (83) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=19548h (103752) map[0m
+[0;32mI (127) esp_image: segment 1: paddr=00029570 vaddr=3ffb0000 size=041e8h ( 16872) load[0m
+[0;32mI (134) esp_image: segment 2: paddr=0002d760 vaddr=40080000 size=028b8h ( 10424) load[0m
+[0;32mI (138) esp_image: segment 3: paddr=00030020 vaddr=400d0020 size=7fd64h (523620) map[0m
+[0;32mI (325) esp_image: segment 4: paddr=000afd8c vaddr=400828b8 size=12each ( 77484) load[0m
+[0;32mI (357) esp_image: segment 5: paddr=000c2c40 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (368) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (368) boot: Disabling RNG early entropy source...[0m
+[0;32mI (379) cpu_start: Multicore app[0m
+[0;32mI (387) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (387) cpu_start: Pro cpu start user code[0m
+[0;32mI (387) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (389) app_init: Application information:[0m
+[0;32mI (393) app_init: Project name:     project06_LECTURE08_LEDC_WIFI[0m
+[0;32mI (399) app_init: App version:      1[0m
+[0;32mI (402) app_init: Compile time:     Apr 19 2026 12:55:49[0m
+[0;32mI (407) app_init: ELF file SHA256:  aa3086a8b...[0m
+[0;32mI (411) app_init: ESP-IDF:          v6.1-dev-1169-g0b8e7b0efa-dirty[0m
+[0;32mI (417) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (421) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (425) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (429) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (435) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (440) heap_init: At 3FFB86A8 len 00027958 (158 KiB): DRAM[0m
+[0;32mI (446) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (451) heap_in0t48k). Using the size in the binary image header.[0m
+[0;32mI (482) main_task: Started on CPU0[0m
+[0;32mI (492) main_task: Calling app_main()[0m
+PWM channels are initialized successfully
+[0;32mI (2522) WIFI: Starting the wifi application task .....[0m
+[0;32mI (2522) WIFI_app: Starting the wifi task ![0m
+[0;32mI (2522) WIFI_app: WIFI task is created successfully[0m
+[0;32mI (2522) main_task: Returned from app_main()[0m
+[0;32mI (2552) wifi_init: rx ba win: 6[0m
+[0;32mI (2552) wifi_init: accept mbox: 6[0m
+[0;32mI (2552) wifi_init: tcpip mbox: 32[0m
+[0;32mI (2552) wifi_init: udp mbox: 6[0m
+[0;32mI (2552) wifi_init: tcp mbox: 6[0m
+[0;32mI (2552) wifi_init: tcp tx win: 5760[0m
+[0;32mI (2562) wifi_init: tcp rx win: 5760[0m
+[0;32mI (2562) wifi_init: tcp mss: 1440[0m
+[0;32mI (2562) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (2572) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;32mI (2572) WIFI_app: starting the dhcp server back[0m
+[0;32mI (2832) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (2922) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (2922) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (2922) WIFI_app: Wifi sta has started[0m
+[0;32mI (2922) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (2922) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (2932) WIFI_app: Wifi ap has started[0m
+[0;32mI (2932) esp_netif_lwip: DHCP server started on interface WIFI_AP_DEF with IP: 192.168.0.1[0m
+[0;32mI (2942) WIFI_app: IP ***event*** ouccererd [0m
+[0;32mI (20372) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (20372) WIFI_app: Wifi ap sta device is connected, MAC : 226:68:122:1:97:207[0m
+[0;32mI (20962) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.0.2[0m
+[0;32mI (20962) WIFI_app: IP ***event*** ouccererd [0m
+[0;32mI (20972) WIFI_app: The ap has assigned an ip : 192.168.0.2 to the device[0m
+[0;32mI (31722) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (31722) WIFI_app: Wifi ap sta device is connected, MAC : 198:43:64:151:82:252[0m
+[0;32mI (33752) esp_netif_lwip: DHCP server assigned IP to a client, IP is: 192.168.0.5[0m
+[0;32mI (33752) WIFI_app: IP ***event*** ouccererd [0m
+[0;32mI (33752) WIFI_app: The ap has assigned an ip : 192.168.0.5 to the device[0m
+[0;32mI (184662) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (184662) WIFI_app: Wifi ap sta device is disconnected[0m
+[0;32mI (201432) WIFI_app: WIFI ***event*** ouccererd [0m
+[0;32mI (201432) WIFI_app: Wifi ap sta device is disconnected[0m

@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/zaeem/projects/project04_ledC_wifi/build/CMakeFiles/bootloader
+/home/zaeem/projects/project04_ledC_wifi/build/CMakeFiles/bootloader.rule
+/home/zaeem/projects/project04_ledC_wifi/build/CMakeFiles/bootloader-complete.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/zaeem/projects/project04_ledC_wifi/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

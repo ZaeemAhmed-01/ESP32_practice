@@ -1,0 +1,2 @@
+source /home/zaeem/projects/project07_http_server/build/bootloader/gdbinit/symbols
+source /home/zaeem/projects/project07_http_server/build/bootloader/gdbinit/connect
